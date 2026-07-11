@@ -8,12 +8,13 @@ import { getFirestore } from 'firebase/firestore';
 //    -> register an app, copy the firebaseConfig object it gives you,
 //    and paste the values below.
 const firebaseConfig = {
-  apiKey: 'REPLACE_ME',
-  authDomain: 'REPLACE_ME.firebaseapp.com',
-  projectId: 'REPLACE_ME',
-  storageBucket: 'REPLACE_ME.appspot.com',
-  messagingSenderId: 'REPLACE_ME',
-  appId: 'REPLACE_ME',
+  apiKey: "AIzaSyA711JivJFEmKAoMU3Giz_tUFaA28Moyo0",
+  authDomain: "cc-lace.firebaseapp.com",
+  projectId: "cc-lace",
+  storageBucket: "cc-lace.firebasestorage.app",
+  messagingSenderId: "72798786376",
+  appId: "1:72798786376:web:eba262b633b740bac7197d",
+  measurementId: "G-54Q0JDKXRK"
 };
 
 export const app = initializeApp(firebaseConfig);
